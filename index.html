@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hina Kanwal | AI Automation Developer</title>
+<meta name="description" content="Hina Kanwal builds n8n automations, RAG chatbots, AI voice agents and WhatsApp booking bots for small businesses. Watch project demos and get in touch.">
+<meta property="og:title" content="Hina Kanwal | AI Automation Developer">
+<meta property="og:description" content="n8n workflows, RAG chatbots, AI voice agents and WhatsApp booking bots. Watch the project demos.">
+<meta property="og:image" content="https://github.com/hina-kanwal-ai.png">
+<link rel="icon" href="https://github.com/hina-kanwal-ai.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FBFAF6; --surface:#FFFFFF; --ink:#16213A; --muted:#5B6476; --line:#E7E4DC;
+    --accent:#0E6B62; --accent-soft:#E3F1EE; --warm:#C8892B;
+    --radius:14px; --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,250,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:"Fraunces",serif;font-weight:600;font-size:20px;text-decoration:none}
+  .navlinks{display:flex;gap:26px;align-items:center;font-size:15px}
+  .navlinks a{text-decoration:none;color:var(--muted)}
+  .navlinks a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-solid{background:var(--ink);color:#fff}
+  .btn-solid:hover{background:#0B1428}
+  .btn-ghost{background:transparent}
+  .navlinks .btn{color:#fff;padding:8px 16px}
+
+  /* hero */
+  .hero{padding:84px 0 72px}
+  .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(38px,5.2vw,60px);margin:14px 0 22px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:19px;color:var(--muted);max-width:560px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+  .portrait{position:relative;justify-self:center}
+  .portrait img{width:280px;height:280px;border-radius:50%;object-fit:cover;border:6px solid var(--surface);box-shadow:0 20px 50px rgba(22,33,58,.14)}
+  .portrait .tag{position:absolute;bottom:14px;left:-18px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;box-shadow:0 6px 18px rgba(22,33,58,.08)}
+  .portrait .tag span{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22A06B;margin-right:8px;vertical-align:middle}
+
+  /* sections */
+  section{padding:76px 0}
+  .section-head{max-width:640px;margin-bottom:40px}
+  .section-head h2{font-size:clamp(30px,3.6vw,40px);margin-top:10px}
+  .section-head p{color:var(--muted);margin-top:12px}
+  .alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .alt .card{background:var(--bg)}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15.5px}
+  .num{font-family:"Fraunces",serif;color:var(--warm);font-size:15px;font-weight:600;margin-bottom:14px;display:block}
+
+  /* projects */
+  .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .project{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .project.featured{grid-column:1 / -1;display:grid;grid-template-columns:1.25fr 1fr}
+  .video{position:relative;aspect-ratio:16/9;background:#0B1428;cursor:pointer;overflow:hidden}
+  .video img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:opacity .2s ease,transform .4s ease}
+  .video:hover img{opacity:1;transform:scale(1.02)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .play{position:absolute;inset:0;display:grid;place-items:center}
+  .play span{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+  .play span::after{content:"";border-left:20px solid var(--ink);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+  .duration{position:absolute;right:12px;bottom:12px;background:rgba(11,20,40,.85);color:#fff;font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:6px}
+  .pbody{padding:24px 26px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .project.featured .pbody{padding:34px}
+  .pbody h3{font-size:23px}
+  .pbody p{color:var(--muted);font-size:15.5px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+  .chip{font-size:13px;font-weight:600;background:var(--accent-soft);color:var(--accent);padding:4px 11px;border-radius:999px}
+  .note{font-size:13.5px;color:var(--muted);font-style:italic}
+  .plinks{display:flex;gap:18px;font-size:14.5px;font-weight:600}
+  .plinks a{color:var(--accent);text-decoration:none}
+  .plinks a:hover{text-decoration:underline}
+
+  /* more work */
+  .more{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .more a{text-decoration:none;display:block;height:100%}
+  .more .card{height:100%;transition:border-color .15s ease,transform .15s ease}
+  .more a:hover .card{border-color:var(--accent);transform:translateY(-2px)}
+  .more h3{font-size:18px}
+  .more p{font-size:14.5px}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
+  .about p{color:var(--muted);margin-bottom:16px}
+  .about p strong{color:var(--ink);font-weight:600}
+  .facts{display:flex;flex-direction:column;gap:14px}
+  .fact{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:14px;font-size:15.5px}
+  .fact b{font-weight:600}
+  .fact span{color:var(--muted);text-align:right}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .tool{font-size:13.5px;border:1px solid var(--line);background:var(--surface);padding:5px 12px;border-radius:8px}
+
+  /* contact */
+  .contact{background:var(--ink);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  .contact h2{font-size:clamp(28px,3.4vw,38px)}
+  .contact p{color:#C3CAD9;margin-top:14px}
+  .contact .ctas{display:flex;flex-direction:column;gap:12px}
+  .contact .btn{justify-content:center;border-color:#fff}
+  .contact .btn-solid{background:#fff;color:var(--ink)}
+  .contact .btn-ghost{color:#fff}
+
+  footer{padding:36px 0 48px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  footer a{color:var(--muted)}
+
+  @media (max-width:900px){
+    .hero .wrap,.about,.contact,.project.featured{grid-template-columns:1fr}
+    .portrait{grid-row:1}
+    .services{grid-template-columns:1fr}
+    .projects{grid-template-columns:1fr}
+    .more{grid-template-columns:repeat(2,1fr)}
+    .navlinks a:not(.btn){display:none}
+    .contact{padding:36px}
+    .hero{padding:52px 0}
+    .portrait img{width:200px;height:200px}
+  }
+  @media (max-width:520px){ .more{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Hina Kanwal</a>
+    <div class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a class="btn btn-solid" href="#contact">Hire me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">AI Automation Developer</span>
+      <h1>AI that answers, books and records, <em>so your team doesn't have to.</em></h1>
+      <p class="lead">I build n8n workflows, RAG chatbots, AI voice agents and WhatsApp booking bots for small businesses, connected to the tools they already use. Every project below has a demo video you can watch.</p>
+      <div class="ctas">
+        <a class="btn btn-solid" href="#work">Watch the demos</a>
+        <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~01532a985b88758421" target="_blank" rel="noopener">Hire me on Upwork</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="https://github.com/hina-kanwal-ai.png" alt="Hina Kanwal">
+      <div class="tag"><span></span>Open to freelance work</div>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What I build</span>
+      <h2>Automation for the jobs your team repeats every day</h2>
+      <p>Booking appointments, answering the same questions, filling in records by hand. These are the jobs I take off your plate.</p>
+    </div>
+    <div class="services">
+      <div class="card">
+        <span class="num">01</span>
+        <h3>n8n workflow automation</h3>
+        <p>Workflows that connect your forms, WhatsApp, databases and calendars, with API and webhook integrations. I also work with Make.com.</p>
+      </div>
+      <div class="card">
+        <span class="num">02</span>
+        <h3>RAG chatbots and AI agents</h3>
+        <p>Chatbots that answer from your own documents, and multi-agent apps that understand a request and act on it.</p>
+      </div>
+      <div class="card">
+        <span class="num">03</span>
+        <h3>Voice agents and WhatsApp bots</h3>
+        <p>Voice receptionists and WhatsApp booking bots, including speech in Urdu and Punjabi as well as English.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Selected work</span>
+      <h2>Projects with demo videos</h2>
+      <p>Click any video to watch it here.</p>
+    </div>
+
+    <div class="projects">
+      <article class="project featured">
+        <div class="video" data-id="lfHlJdrvm-Y">
+          <img src="https://i.ytimg.com/vi/lfHlJdrvm-Y/hqdefault.jpg" alt="Smile Care Dental demo video" loading="lazy">
+          <div class="play"><span></span></div><div class="duration">2:43</div>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Healthcare · Automation</span>
+          <h3>Smile Care Dental AI</h3>
+          <p>An AI receptionist for a dental clinic. Patients book over WhatsApp, the system creates the appointment and sends reports online, so staff don't have to handle every booking by hand.</p>
+          <div class="chips"><span class="chip">n8n</span><span class="chip">WhatsApp API</span><span class="chip">Voice AI</span></div>
+          <div class="plinks"><a href="https://github.com/hina-kanwal-ai/smile-care-dental-appointment-AI-system" target="_blank" rel="noopener">View workflows on GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="video" data-id="0iOL8Jw9XqU">
+          <img src="https://i.ytimg.com/vi/0iOL8Jw9XqU/hqdefault.jpg" alt="KhidmatAI demo video" loading="lazy">
+          <div class="play"><span></span></div><div class="duration">3:03</div>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Multi-agent AI</span>
+          <h3>KhidmatAI</h3>
+          <p>A booking app run by four AI agents working together: one detects the customer's language, one understands the request, one ranks the best service providers and one makes the booking.</p>
+          <div class="chips"><span class="chip">AI agents</span><span class="chip">LLM</span><span class="chip">Booking</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="video" data-id="sY0W5TiGp50">
+          <img src="https://i.ytimg.com/vi/sY0W5TiGp50/hqdefault.jpg" alt="Amanat Health demo video" loading="lazy">
+          <div class="play"><span></span></div><div class="duration">1:41</div>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Voice AI · Healthcare</span>
+          <h3>Amanat Health</h3>
+          <p>Lady Health Workers record patient visits just by speaking, in Urdu, Punjabi or English, even mixed in one sentence. The AI turns it into a structured record and flags danger signs.</p>
+          <p class="note">Hackathon team project</p>
+          <div class="chips"><span class="chip">Voice AI</span><span class="chip">AssemblyAI</span><span class="chip">Python</span></div>
+          <div class="plinks"><a href="https://github.com/hina-kanwal-ai/Amanat-Health" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="video" data-id="rYmKSi118yE">
+          <img src="https://i.ytimg.com/vi/rYmKSi118yE/hqdefault.jpg" alt="Sirat ul Mustaqeem demo video" loading="lazy">
+          <div class="play"><span></span></div><div class="duration">1:34</div>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">AI assistant · Travel</span>
+          <h3>Sirat ul Mustaqeem</h3>
+          <p>An AI companion for Umrah and Hajj pilgrims. It guides them through the rituals, packing and visa questions, and answers in Arabic, English, Urdu, Malay, Turkish and French.</p>
+          <div class="chips"><span class="chip">LLM</span><span class="chip">Multilingual</span><span class="chip">AI assistant</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="video" data-id="517L0eIS1V8">
+          <img src="https://i.ytimg.com/vi/517L0eIS1V8/hqdefault.jpg" alt="Book Recommender demo video" loading="lazy">
+          <div class="play"><span></span></div><div class="duration">0:58</div>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Machine learning</span>
+          <h3>Book Recommender</h3>
+          <p>A web app that suggests books in two ways: the most popular titles overall, and books similar to ones you already like, using collaborative filtering.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Collaborative filtering</span></div>
+          <div class="plinks"><a href="https://github.com/hina-kanwal-ai/Book-Recommender-System" target="_blank" rel="noopener">GitHub</a></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="section-head" style="margin-top:64px;margin-bottom:24px">
+      <h2 style="font-size:26px">More on GitHub</h2>
+    </div>
+    <div class="more">
+      <a href="https://github.com/hina-kanwal-ai/TicTacToeAI" target="_blank" rel="noopener"><div class="card"><h3>Beat the AI</h3><p>Tic-Tac-Toe against a Q-learning agent trained on 100,000 self-play games.</p></div></a>
+      <a href="https://github.com/hina-kanwal-ai/UsedCarPricePredictor" target="_blank" rel="noopener"><div class="card"><h3>Used Car Price Predictor</h3><p>Estimates a used car's price from its specifications. Built with Streamlit.</p></div></a>
+      <a href="https://github.com/hina-kanwal-ai/CustomerSegmentFinder" target="_blank" rel="noopener"><div class="card"><h3>Customer Segment Finder</h3><p>Groups customers into segments with K-Means for targeted marketing.</p></div></a>
+      <a href="https://github.com/hina-kanwal-ai/Little-Qari-Tajweed" target="_blank" rel="noopener"><div class="card"><h3>Little Qari</h3><p>Tajweed lessons that help children read the Quran with correct pronunciation.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow">About me</span>
+      <h2 style="font-size:clamp(30px,3.6vw,40px);margin:10px 0 22px">A business owner who builds AI</h2>
+      <p>I moved into AI and automation in 2025 and have worked as a <strong>freelance AI Automation Developer</strong> since then.</p>
+      <p>Before that I ran my own clothing business, Brandz &amp; Demandz, for over ten years. I know what it's like to answer the same customer questions all day, so I build systems around how a business actually works, not just whether the code runs.</p>
+      <p>I'm based in Pakistan and work with clients remotely in English and Urdu.</p>
+      <div class="tools">
+        <span class="tool">Python</span><span class="tool">n8n</span><span class="tool">Make.com</span><span class="tool">LLM APIs</span><span class="tool">RAG</span><span class="tool">Vector databases</span><span class="tool">Vapi</span><span class="tool">Supabase</span><span class="tool">PostgreSQL</span><span class="tool">FastAPI</span><span class="tool">Flask</span><span class="tool">Streamlit</span><span class="tool">scikit-learn</span><span class="tool">pandas</span><span class="tool">Docker</span><span class="tool">AWS</span>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Focus</b><span>AI automation, RAG, voice AI</span></div>
+      <div class="fact"><b>Languages</b><span>English, Urdu</span></div>
+      <div class="fact"><b>Certification</b><span>AWS AI &amp; ML Scholars, Udacity &amp; AWS (2026)</span></div>
+      <div class="fact"><b>Certification</b><span>Microsoft AI Skills Fest (2026)</span></div>
+      <div class="fact"><b>Code</b><span><a href="https://github.com/hina-kanwal-ai" target="_blank" rel="noopener">github.com/hina-kanwal-ai</a></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Have a task your team repeats every day?</h2>
+        <p>Send me a few lines about it, or an idea for a chatbot or voice agent, and I'll reply with how I would build it.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-solid" href="https://www.upwork.com/freelancers/~01532a985b88758421" target="_blank" rel="noopener">Hire me on Upwork</a>
+        <a class="btn btn-ghost" href="mailto:hina.kanwal.ai@gmail.com">hina.kanwal.ai@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Hina Kanwal</span>
+    <span><a href="https://github.com/hina-kanwal-ai" target="_blank" rel="noopener">GitHub</a> &middot; <a href="https://www.upwork.com/freelancers/~01532a985b88758421" target="_blank" rel="noopener">Upwork</a> &middot; <a href="mailto:hina.kanwal.ai@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.video').forEach(function(v){
+    v.addEventListener('click', function(){
+      if (v.querySelector('iframe')) return;
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.id + '?autoplay=1&rel=0';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      f.title = v.querySelector('img').alt;
+      v.innerHTML = '';
+      v.appendChild(f);
+    });
+  });
+</script>
+</body>
+</html>
