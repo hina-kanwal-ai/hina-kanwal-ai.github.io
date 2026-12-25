@@ -7,50 +7,56 @@
 <meta name="description" content="Hina Kanwal builds n8n automations, RAG chatbots, AI voice agents and WhatsApp booking bots for small businesses. Watch project demos and get in touch.">
 <meta property="og:title" content="Hina Kanwal | AI Automation Developer">
 <meta property="og:description" content="n8n workflows, RAG chatbots, AI voice agents and WhatsApp booking bots. Watch the project demos.">
-<meta property="og:image" content="https://github.com/hina-kanwal-ai.png">
-<link rel="icon" href="https://github.com/hina-kanwal-ai.png">
+<meta property="og:image" content="https://hina-kanwal-ai.github.io/preview.png">
+<link rel="icon" href="hina-kanwal.jpg">
+<meta name="theme-color" content="#040F23">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#FBFAF6; --surface:#FFFFFF; --ink:#16213A; --muted:#5B6476; --line:#E7E4DC;
-    --accent:#0E6B62; --accent-soft:#E3F1EE; --warm:#C8892B;
+    --bg:#040F23; --surface:#0B1A38; --ink:#FFFFFF; --muted:#B7C2D8; --line:#1F3159; --navy:#040F23;
+    --accent:#F28C28; --accent-soft:rgba(242,140,40,.14); --warm:#F28C28;
     --radius:14px; --max:1080px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+  body{font-family:"Poppins",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16.5px}
   a{color:inherit}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-  h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+  h1,h2,h3{font-family:"Poppins",system-ui,sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
   .eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 
   /* nav */
-  nav{position:sticky;top:0;z-index:10;background:rgba(251,250,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{position:sticky;top:0;z-index:10;background:rgba(4,15,35,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-family:"Fraunces",serif;font-weight:600;font-size:20px;text-decoration:none}
+  .brand{font-family:"Poppins",sans-serif;font-weight:600;font-size:20px;text-decoration:none}
   .navlinks{display:flex;gap:26px;align-items:center;font-size:15px}
   .navlinks a{text-decoration:none;color:var(--muted)}
-  .navlinks a:hover{color:var(--ink)}
+  .navlinks a:not(.btn):hover{color:var(--ink)}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s ease,background .15s ease}
   .btn:hover{transform:translateY(-1px)}
-  .btn-solid{background:var(--ink);color:#fff}
-  .btn-solid:hover{background:#0B1428}
+  .btn-solid{background:var(--accent);border-color:var(--accent);color:var(--navy)}
+  .btn-solid:hover{background:#FFA64D;border-color:#FFA64D}
+  a:focus-visible,.video:focus-visible{outline:3px solid #FFA64D;outline-offset:3px}
   .btn-ghost{background:transparent}
-  .navlinks .btn{color:#fff;padding:8px 16px}
+  .navlinks .btn{color:var(--navy);padding:8px 16px}
 
   /* hero */
-  .hero{padding:84px 0 72px}
+  .hero{padding:84px 0 120px;position:relative;overflow:hidden}
+  .hero .wrap{position:relative;z-index:1}
+  .curves{position:absolute;left:0;bottom:0;width:100%;height:130px}
+  .curves path{fill:none;stroke:#2A52B0;stroke-width:2;vector-effect:non-scaling-stroke}
+  .curves path+path{opacity:.5}
   .hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center}
   .hero h1{font-size:clamp(38px,5.2vw,60px);margin:14px 0 22px}
   .hero h1 em{font-style:normal;color:var(--accent)}
   .hero p.lead{font-size:19px;color:var(--muted);max-width:560px}
   .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
   .portrait{position:relative;justify-self:center}
-  .portrait img{width:280px;height:280px;border-radius:50%;object-fit:cover;border:6px solid var(--surface);box-shadow:0 20px 50px rgba(22,33,58,.14)}
-  .portrait .tag{position:absolute;bottom:14px;left:-18px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;box-shadow:0 6px 18px rgba(22,33,58,.08)}
-  .portrait .tag span{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22A06B;margin-right:8px;vertical-align:middle}
+  .portrait img{width:280px;height:280px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .portrait .tag{position:absolute;bottom:14px;left:-18px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .portrait .tag span{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3DD68C;margin-right:8px;vertical-align:middle}
 
   /* sections */
   section{padding:76px 0}
@@ -65,20 +71,20 @@
   .alt .card{background:var(--bg)}
   .card h3{font-size:21px;margin-bottom:8px}
   .card p{color:var(--muted);font-size:15.5px}
-  .num{font-family:"Fraunces",serif;color:var(--warm);font-size:15px;font-weight:600;margin-bottom:14px;display:block}
+  .num{font-family:"Poppins",sans-serif;color:var(--warm);font-size:15px;font-weight:600;margin-bottom:14px;display:block}
 
   /* projects */
   .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
   .project{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
   .project.featured,.project:last-child:nth-child(even){grid-column:1 / -1;display:grid;grid-template-columns:1.25fr 1fr}
   .project:last-child:nth-child(even) .pbody{padding:34px}
-  .video{position:relative;aspect-ratio:16/9;background:#0B1428;cursor:pointer;overflow:hidden}
+  .video{position:relative;aspect-ratio:16/9;background:#07142D;cursor:pointer;overflow:hidden}
   .video img{width:100%;height:100%;object-fit:cover;opacity:.88;transition:opacity .2s ease,transform .4s ease}
   .video:hover img{opacity:1;transform:scale(1.02)}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .play{position:absolute;inset:0;display:grid;place-items:center}
-  .play span{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
-  .play span::after{content:"";border-left:20px solid var(--ink);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+  .play span{width:66px;height:66px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+  .play span::after{content:"";border-left:20px solid var(--navy);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
   .duration{position:absolute;right:12px;bottom:12px;background:rgba(11,20,40,.85);color:#fff;font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:6px}
   .pbody{padding:24px 26px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
   .project.featured .pbody{padding:34px}
@@ -111,13 +117,12 @@
   .tool{font-size:13.5px;border:1px solid var(--line);background:var(--surface);padding:5px 12px;border-radius:8px}
 
   /* contact */
-  .contact{background:var(--ink);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  .contact{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);color:#fff;border-radius:22px;padding:56px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
   .contact h2{font-size:clamp(28px,3.4vw,38px)}
-  .contact p{color:#C3CAD9;margin-top:14px}
+  .contact p{color:var(--muted);margin-top:14px}
   .contact .ctas{display:flex;flex-direction:column;gap:12px}
-  .contact .btn{justify-content:center;border-color:#fff}
-  .contact .btn-solid{background:#fff;color:var(--ink)}
-  .contact .btn-ghost{color:#fff}
+  .contact .btn{justify-content:center}
+  .contact .btn-ghost{color:#fff;border-color:#fff}
 
   footer{padding:36px 0 48px;color:var(--muted);font-size:14px}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
@@ -141,7 +146,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#">Hina Kanwal</a>
+    <a class="brand" href="#">Hina <span style="color:var(--accent)">Kanwal</span></a>
     <div class="navlinks">
       <a href="#services">Services</a>
       <a href="#work">Work</a>
@@ -163,10 +168,11 @@
       </div>
     </div>
     <div class="portrait">
-      <img src="https://github.com/hina-kanwal-ai.png" alt="Hina Kanwal">
+      <img src="hina-kanwal.jpg" alt="Hina Kanwal" width="280" height="280">
       <div class="tag"><span></span>Open to freelance work</div>
     </div>
   </div>
+  <svg class="curves" viewBox="0 0 1127 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 84 C170 32 330 33 445 36 C590 41 700 89 830 89 C960 89 1050 53 1127 34"/><path d="M0 104 C170 58 330 58 445 63 C590 70 700 115 830 115 C960 115 1050 81 1127 62"/></svg>
 </header>
 
 <section id="services" class="alt">
